@@ -1,0 +1,14 @@
+# Data Handling and Analysis
+pandas
+numpy
+
+# API and HTTP Requests
+requests
+
+# Visualization (for Step 4 of your research)
+matplotlib
+seaborn
+
+# Database Interaction
+# (sqlite3 is built into Python, but we include it for documentation)
+db-sqlite3
